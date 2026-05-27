@@ -26,7 +26,7 @@ app.get("/employees/random", (req, res) => {
 
 /** /employees/:id sends employee with the given id
  */
-app.get("employees/:id", (req, res) => {
+app.get("/employees/:id", (req, res) => {
   const { id } = req.params;
   const employee = getEmployee(+id);
 
